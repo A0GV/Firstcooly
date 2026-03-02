@@ -1,0 +1,3 @@
+# Decision de diseño
+
+Quise hacer una Pequeña parte para los perros que he tenido, ¿Cómo? Por si alguien quisiera conocer las mascotas que he tenido y un poquito de ellas como su personalidad y el cómo son. Así como una foto de cada mascota. Por eso decidi hacer tipo cartes con un resumen de cada una, a su vez que me lo imagine como si fuera de una plataforma grande y que cada usuario pueda ver el de los demas, por eso arriba a la izquierrrda esta usuario
